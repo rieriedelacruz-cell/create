@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project CREATE Toolkit - Teacher Manual</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800">
+
+<!-- Mobile / Tablet Top Navigation -->
+<header class="w-full bg-slate-900 text-white md:hidden no-print sticky top-0 z-20">
+  <div class="flex items-center justify-between px-4 py-3">
+    <span class="font-bold text-blue-400">Project CREATE</span>
+
+    <button id="menuToggle" class="text-white text-xl focus:outline-none">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- Dropdown Menu -->
+  <nav id="mobileMenu" class="hidden bg-slate-800 border-t border-slate-700">
+    <ul class="flex flex-col text-sm">
+      <li><a href="#intro" class="block px-4 py-3 hover:bg-slate-700">Introduction</a></li>
+      <li><a href="#principles" class="block px-4 py-3 hover:bg-slate-700">Design Principles</a></li>
+      <li><a href="#warmups" class="block px-4 py-3 hover:bg-slate-700">Warm-Ups</a></li>
+      <li><a href="#storybuilding" class="block px-4 py-3 hover:bg-slate-700">Story Building</a></li>
+      <li><a href="#lessonplans" class="block px-4 py-3 hover:bg-slate-700">Lesson Plans</a></li>
+	  <li><a href="#writing-scaffolding" class="block px-4 py-3 hover:bg-slate-700">Scaffolding Toolkit</a></li>
+      <li><a href="#frameworks" class="block px-4 py-3 hover:bg-slate-700">Frameworks</a></li>
+      <li><a href="#rubrics" class="block px-4 py-3 hover:bg-slate-700">Assessment</a></li>
+   <!--   <li><a href="#guidance" class="block px-4 py-3 hover:bg-slate-700">Teacher Guidance</a></li> -->
+      <li><a href="#appendix" class="block px-4 py-3 hover:bg-slate-700">Appendix</a></li>
+      <li><a href="#references" class="block px-4 py-3 hover:bg-slate-700">References</a></li>
+
+      <li class="border-t border-slate-700">
+        <button onclick="window.print()"
+          class="w-full text-left px-4 py-3 hover:bg-slate-700 text-blue-300">
+          <i class="fas fa-print mr-2"></i> Print Manual
+        </button>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+
+    <!-- Sidebar Navigation -->
+    <div class="sidebar fixed top-0 left-0 h-screen w-64 bg-slate-900 text-white overflow-y-auto hidden md:block z-10 print:hidden">
+        <div class="p-6">
+            <h2 class="text-xl font-bold mb-6 text-blue-400">Project CREATE</h2>
+            <nav class="space-y-3 text-sm">
+                <a href="#intro" class="block hover:text-blue-300 transition"><i class="fas fa-info-circle w-6"></i> Introduction</a>
+                <a href="#principles" class="block hover:text-blue-300 transition"><i class="fas fa-pen-ruler w-6"></i> Design Principles</a>
+                <a href="#warmups" class="block hover:text-blue-300 transition"><i class="fas fa-bolt w-6"></i> Warm-Ups</a>
+                <a href="#storybuilding" class="block hover:text-blue-300 transition"><i class="fas fa-users w-6"></i> Story Building</a>
+                <a href="#lessonplans" class="block hover:text-blue-300 transition"><i class="fas fa-clipboard-list w-6"></i> Lesson Plans</a>
+				<a href="#writing-scaffolding" class="block hover:text-blue-300 transition"> <i class="fas fa-layer-group w-6"></i> Scaffolding Toolkit </a>
+                <a href="#frameworks" class="block hover:text-blue-300 transition"><i class="fas fa-brain w-6"></i> Universal Frameworks</a>
+                <a href="#rubrics" class="block hover:text-blue-300 transition"><i class="fas fa-table w-6"></i> Assessment Matrix</a>
+           <!--     <a href="#guidance" class="block hover:text-blue-300 transition"><i class="fas fa-chalkboard-teacher w-6"></i> Teacher Guidance</a> -->
+                <a href="#appendix" class="block hover:text-blue-300 transition"><i class="fas fa-folder-open w-6"></i> Appendix</a>
+                <a href="#references" class="block hover:text-blue-300 transition"><i class="fas fa-book w-6"></i> References</a>
+            </nav>
+            <div class="mt-8 pt-6 border-t border-slate-700">
+                <button onclick="window.print()" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded transition">
+                    <i class="fas fa-print mr-2"></i> Print Manual
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="main-content md:ml-64 p-8 max-w-5xl mx-auto">
+        
+        <!-- Cover Page -->
+        <section id="cover" class="page-container p-12 mb-8 flex flex-col justify-center items-center text-center bg-white rounded-lg print-cover">
+            <div class="mb-6 text-blue-600 text-6xl">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            <h1 class="text-5xl font-bold text-slate-900 mb-4 tracking-tight">Project CREATE Toolkit</h1>
+            <p class="text-2xl text-slate-600 serif italic mb-8">Creative Thinking Integration for Junior High School English Teachers</p>
+            <div class="w-24 h-1 bg-blue-500 mb-8"></div>
+            <p class="text-gray-500 font-bold uppercase tracking-widest text-sm">Teacher's Resource Guide</p>
+        </section>
+
+        <!-- Introduction -->
+        <section id="intro" class="page-container p-10 mb-8 rounded-lg page-break">
+            <h2 class="text-3xl font-bold text-slate-800 chapter-header">1. Introduction & Rationale</h2>
+            
+            <!-- Research Basis Block (Narrative Update) -->
+            <div class="bg-blue-50 border-l-4 border-blue-600 p-6 mb-8 rounded-r-lg">
+                <h3 class="text-lg font-bold text-blue-900 mb-2"><i class="fas fa-microscope mr-2"></i>Basis of the Toolkit</h3>
+                <p class="text-slate-800 leading-relaxed mb-3">
+                    This toolkit was developed as a direct response to the findings of a research study on English teachers' perceptions and challenges regarding creative thinking. The study revealed a compelling contrast: while teachers universally recognize the vital importance of creative thinking in the classroom, a vast majority have not received specific training on how to teach it effectively. Furthermore, educators consistently identified time constraints, resource limitations, and a lack of exposure to practical strategies as the primary barriers to implementation.
+                </p>
+                <p class="text-slate-800 leading-relaxed">
+                    Consequently, Project CREATE is designed specifically to address these gaps by providing time-efficient, low-resource strategies that require no specialized training to implement, ensuring that creativity can be woven seamlessly into the existing curriculum.
+                </p>
+            </div>
+
+<div class="flex flex-row gap-8">
+    <div>
+        <h3 class="text-xl font-semibold text-blue-700 mb-2">Purpose</h3>
+        <p class="mb-4 leading-relaxed">
+            To support teachers in embedding creative thinking naturally into lessons without adding extra workload to the curriculum.
+        </p>
+    </div>
+    
+    <div>
+        <h3 class="text-xl font-semibold text-blue-700 mb-2">Why It Matters</h3>
+        <p class="mb-4 leading-relaxed">
+            Enhances student fluency, flexibility, originality, problem-solving capabilities, and overall engagement in English subjects.
+        </p>
+    </div>
+</div>
+        </section>
+
+        <!-- Design Principles -->
+        <section id="principles" class="page-container p-10 mb-8 rounded-lg">
+            <h2 class="text-3xl font-bold text-slate-800 chapter-header">2. Toolkit Design Principles</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="border border-slate-200 p-6 rounded-lg hover:shadow-lg transition bg-white">
+                    <div class="text-blue-500 text-2xl mb-3"><i class="fas fa-clock"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Time-Efficient</h3>
+                    <p class="text-sm text-gray-600">Designed for 5–15 minute activities that don't derail the lesson plan.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="border border-slate-200 p-6 rounded-lg hover:shadow-lg transition bg-white">
+                    <div class="text-green-500 text-2xl mb-3"><i class="fas fa-puzzle-piece"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Ease of Integration</h3>
+                    <p class="text-sm text-gray-600">Embedded directly in lessons; no separate "creative thinking" hour needed.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="border border-slate-200 p-6 rounded-lg hover:shadow-lg transition bg-white">
+                    <div class="text-purple-500 text-2xl mb-3"><i class="fas fa-layer-group"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Flexibility</h3>
+                    <p class="text-sm text-gray-600">Adaptable across grade levels (7-10), topics, and various lesson types.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="border border-slate-200 p-6 rounded-lg hover:shadow-lg transition bg-white">
+                    <div class="text-red-500 text-2xl mb-3"><i class="fas fa-check-double"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Alignment</h3>
+                    <p class="text-sm text-gray-600">Fully aligned with MELC and DepEd standards.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="border border-slate-200 p-6 rounded-lg hover:shadow-lg transition bg-white">
+                    <div class="text-yellow-500 text-2xl mb-3"><i class="fas fa-scale-balanced"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Practical Assessment</h3>
+                    <p class="text-sm text-gray-600">Criterion-based, fair, and holistic rubrics provided.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Component 1: Warm Ups -->
+        <section id="warmups" class="page-container p-10 mb-8 rounded-lg page-break">
+            <h2 class="text-3xl font-bold text-slate-800 chapter-header">3. Core Components</h2>
+            <h3 class="text-xl font-bold text-blue-700 mb-4">Component 1: Quick Divergent-Thinking Warm-Ups</h3>
+            <p class="mb-4 text-gray-600">Short exercises to wake up the brain before the main lesson.</p>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-slate-800 text-white">
+                            <th class="p-3 rounded-tl-lg">Strategy</th>
+                            <th class="p-3">Description</th>
+                            <th class="p-3">Sample Lesson Application</th>
+                            <th class="p-3 rounded-tr-lg w-24">Time</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm">
+                        <tr class="border-b border-gray-200 odd:bg-white even:bg-slate-50">
+                            <td class="p-3 font-semibold text-blue-800">“What If?” Variations</td>
+                            <td class="p-3">Generate alternative scenarios.</td>
+                            <td class="p-3"><em>Grammar:</em> "Maria went to the market." → "What if she forgot her wallet?"</td>
+                            <td class="p-3">5 min</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 odd:bg-white even:bg-slate-50">
+                            <td class="p-3 font-semibold text-blue-800">Alternative Endings</td>
+                            <td class="p-3">Suggest multiple conclusions.</td>
+                            <td class="p-3"><em>Reading:</em> Short story excerpt → Create 3–5 different endings.</td>
+                            <td class="p-3">5–7 min</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 odd:bg-white even:bg-slate-50">
+                            <td class="p-3 font-semibold text-blue-800">Rapid Idea Listing</td>
+                            <td class="p-3">Brainstorm as many ideas as possible.</td>
+                            <td class="p-3"><em>Vocabulary:</em> List words describing a "hero" in 60 seconds.</td>
+                            <td class="p-3">5 min</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 odd:bg-white even:bg-slate-50">
+                            <td class="p-3 font-semibold text-blue-800">Word Association Chains</td>
+                            <td class="p-3">Connect words semantically.</td>
+                            <td class="p-3"><em>Vocabulary:</em> market → fruits → apples → red → fire truck...</td>
+                            <td class="p-3">5 min</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 odd:bg-white even:bg-slate-50">
+                            <td class="p-3 font-semibold text-blue-800">Question Storming</td>
+                            <td class="p-3">Generate questions from a prompt.</td>
+                            <td class="p-3"><em>Reading:</em> "Tom sneaks out to play." → Why? What next? Who saw him?</td>
+                            <td class="p-3">5 min</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 odd:bg-white even:bg-slate-50">
+                            <td class="p-3 font-semibold text-blue-800">Character Perspective Shift</td>
+                            <td class="p-3">Retell from another viewpoint.</td>
+                            <td class="p-3"><em>Literature:</em> Little Red Riding Hood from the wolf’s perspective.</td>
+                            <td class="p-3">5–7 min</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 odd:bg-white even:bg-slate-50">
+                            <td class="p-3 font-semibold text-blue-800">Quick Picture Prompts</td>
+                            <td class="p-3">Story from an image.</td>
+                            <td class="p-3"><em>Storytelling:</em> Image of a mysterious door → Describe what's behind it.</td>
+                            <td class="p-3">5–7 min</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Component 2: Story Building -->
+        <section id="storybuilding" class="page-container p-10 mb-8 rounded-lg">
+            <h3 class="text-xl font-bold text-blue-700 mb-4">Component 2: Mini Collaborative Story-Building</h3>
+            <p class="mb-4 text-gray-600">Group activities to foster collaboration and narrative skills.</p>
+            
+            <div class="grid gap-6">
+                <!-- Activity Block -->
+                <div class="bg-white border-l-4 border-green-500 shadow-sm p-4">
+                    <div class="flex justify-between items-start">
+                        <h4 class="font-bold text-lg text-slate-800">Round-Robin Story</h4>
+                        <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">10–15 min</span>
+                    </div>
+                    <p class="text-sm mt-1"><strong>Description:</strong> Build story one sentence at a time.</p>
+                    <p class="text-sm mt-1"><strong>Roles:</strong> Writer, Editor, Presenter</p>
+                    <p class="text-sm mt-1 italic text-gray-600">Sample: Narrative writing prompt "It was a rainy afternoon…"</p>
+                </div>
+
+                <!-- Activity Block -->
+                <div class="bg-white border-l-4 border-green-500 shadow-sm p-4">
+                    <div class="flex justify-between items-start">
+                        <h4 class="font-bold text-lg text-slate-800">Collaborative Dialogue</h4>
+                        <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">10 min</span>
+                    </div>
+                    <p class="text-sm mt-1"><strong>Description:</strong> Create dialogues between characters.</p>
+                    <p class="text-sm mt-1"><strong>Roles:</strong> Writer, Editor, Presenter</p>
+                    <p class="text-sm mt-1 italic text-gray-600">Sample: Grammar & Speaking prompt "Friends meet after vacation"</p>
+                </div>
+
+                <!-- Activity Block -->
+                <div class="bg-white border-l-4 border-green-500 shadow-sm p-4">
+                    <div class="flex justify-between items-start">
+                        <h4 class="font-bold text-lg text-slate-800">Picture-Based Storytelling</h4>
+                        <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">10–12 min</span>
+                    </div>
+                    <p class="text-sm mt-1"><strong>Description:</strong> Generate stories from an image.</p>
+                    <p class="text-sm mt-1"><strong>Roles:</strong> Illustrator, Writer, Presenter</p>
+                    <p class="text-sm mt-1 italic text-gray-600">Sample: Short story prompt "A mysterious key leads to adventure"</p>
+                </div>
+
+                <!-- Activity Block -->
+                <div class="bg-white border-l-4 border-green-500 shadow-sm p-4">
+                    <div class="flex justify-between items-start">
+                        <h4 class="font-bold text-lg text-slate-800">Character Interview</h4>
+                        <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">10 min</span>
+                    </div>
+                    <p class="text-sm mt-1"><strong>Description:</strong> Role-play interview with a character.</p>
+                    <p class="text-sm mt-1"><strong>Roles:</strong> Interviewer, Character, Note-taker, Presenter</p>
+                    <p class="text-sm mt-1 italic text-gray-600">Sample: Reading prompt "Tom Sawyer explains his actions"</p>
+                </div>
+            </div>
+			
+<!-- Pro Tip -->
+<div class="mt-8 bg-yellow-50 border border-yellow-200 p-4 rounded-lg flex items-start">
+    <div class="text-yellow-500 text-2xl mr-4"><i class="fas fa-lightbulb"></i></div>
+    <div>
+        <h4 class="font-bold text-yellow-800">Pro-Tip</h4>
+        <p class="text-sm text-yellow-900">Rotate Roles – Ensure every student gets a chance to be the Writer, Presenter, or Editor in collaborative activities.</p>
+    </div>
+</div>
+        </section>
+
+        <!-- Component 3: Lesson Plans -->
+        <section id="lessonplans" class="page-container p-10 mb-8 rounded-lg page-break">
+            <h3 class="text-xl font-bold text-blue-700 mb-6">Component 3: Pre-Designed Lesson Plan Templates</h3>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Grammar Template -->
+                <div class="border border-slate-300 rounded-lg overflow-hidden">
+                    <div class="bg-slate-100 p-4 border-b border-slate-300">
+                        <h4 class="font-bold text-slate-800 text-center">Grammar: Past Tense Narration</h4>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-blue-500"><i class="fas fa-sun"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Warm-Up</span>
+                                <p class="text-sm">"What If?" Variations regarding past events.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-gray-400"><i class="fas fa-chalkboard"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Mini-Lesson</span>
+                                <p class="text-sm">Past tense review (regular/irregular verbs).</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-green-500"><i class="fas fa-pencil-alt"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Main Task</span>
+                                <p class="text-sm">Round-Robin Story using past tense verbs.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-purple-500"><i class="fas fa-comments"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Reflection</span>
+                                <p class="text-sm">Group presentations + peer feedback.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-red-500"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Assessment</span>
+                                <p class="text-sm">Individual sentence with personal event + creative twist.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Literature Template -->
+                <div class="border border-slate-300 rounded-lg overflow-hidden">
+                    <div class="bg-slate-100 p-4 border-b border-slate-300">
+                        <h4 class="font-bold text-slate-800 text-center">Literature: Short Story Comprehension</h4>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-blue-500"><i class="fas fa-image"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Warm-Up</span>
+                                <p class="text-sm">Picture prompt → predict story events.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-gray-400"><i class="fas fa-chalkboard"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Mini-Lesson</span>
+                                <p class="text-sm">Identify plot, character, setting, and conflict.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-green-500"><i class="fas fa-theater-masks"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Main Task</span>
+                                <p class="text-sm">Picture-Based Storytelling / Character Interview.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-purple-500"><i class="fas fa-comments"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Reflection</span>
+                                <p class="text-sm">Present stories/interviews; class discussion.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="w-8 flex-shrink-0 text-red-500"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <span class="font-bold text-sm uppercase tracking-wide text-gray-500">Assessment</span>
+                                <p class="text-sm">Write an alternative ending or new character paragraph.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-4 text-center text-sm italic text-gray-500">Note: Templates are adaptable for any grade level; creative thinking is integrated, not separate.</p>
+        </section>
+		
+
+<!-- Writing Scaffolding Toolkit -->
+<section id="writing-scaffolding" class="page-container p-10 mb-8 rounded-lg bg-white">
+    
+    <div class="vst-container">
+        <h1 class="text-3xl font-bold text-slate-800 mb-6">4. Writing Scaffolding Toolkit</h1>
+
+        <!-- Tool A -->
+        <h2 class="text-2xl font-semibold mt-6 mb-2 text-indigo-700">Tool A: Sentence-Building Bricks</h2>
+        <p class="text-gray-600 mb-4">Visualize the architecture of your sentence. Focus on flow and variety!</p>
+
+        <div class="vst-brick-grid mb-4">
+            <div class="vst-brick vst-brick-subject">SUBJECT<br><small>(Who / What)</small></div>
+            <div class="vst-brick vst-brick-verb">ACTION VERB<br><small>(The Movement)</small></div>
+            <div class="vst-brick vst-brick-object">OBJECT<br><small>(The Receiver)</small></div>
+            <div class="vst-brick vst-brick-detail">DETAIL / ADVERB<br><small>(How / When / Where)</small></div>
+        </div>
+
+        <div class="vst-tip bg-indigo-50 p-4 rounded-lg border-l-4 border-indigo-500 mb-8">
+            <strong>Teacher Tip:</strong> Challenge students to swap the action verb for a more precise or vivid verb.
+        </div>
+
+        <!-- Tool B -->
+        <h2 class="text-2xl font-semibold mt-6 mb-4 text-orange-700">Tool B: Before & After Frames</h2>
+        <div class="vst-frame-grid mb-8">
+            <div class="vst-frame bg-orange-50 p-4 rounded-lg border-l-4 border-orange-500">
+                <span class="vst-frame-title font-bold">1. Status Quo</span><br>
+                <small>Life before the change…</small>
+            </div>
+            <div class="vst-frame bg-orange-50 p-4 rounded-lg border-l-4 border-orange-500">
+                <span class="vst-frame-title font-bold">2. The Event</span><br>
+                <small>The spark or conflict…</small>
+            </div>
+            <div class="vst-frame bg-orange-50 p-4 rounded-lg border-l-4 border-orange-500">
+                <span class="vst-frame-title font-bold">3. New Reality</span><br>
+                <small>The new normal…</small>
+            </div>
+        </div>
+
+        <!-- Tool C -->
+        <h2 class="text-2xl font-semibold mt-6 mb-2 text-teal-700">Tool C: The Sensory Hand</h2>
+        <p class="text-gray-600 mb-4">Describe your setting using all five senses.</p>
+
+        <div class="vst-hand grid grid-cols-2 md:grid-cols-5 gap-4">
+            <div class="vst-finger vst-sight bg-teal-50 p-4 rounded-lg text-center border-b-4 border-teal-500">
+                SIGHT<br><small>Color / Light</small>
+            </div>
+            <div class="vst-finger vst-sound bg-teal-50 p-4 rounded-lg text-center border-b-4 border-teal-500">
+                SOUND<br><small>Noise / Pitch</small>
+            </div>
+            <div class="vst-finger vst-touch bg-teal-50 p-4 rounded-lg text-center border-b-4 border-teal-500">
+                TOUCH<br><small>Texture / Temp</small>
+            </div>
+            <div class="vst-finger vst-taste bg-teal-50 p-4 rounded-lg text-center border-b-4 border-teal-500">
+                TASTE<br><small>Flavor</small>
+            </div>
+            <div class="vst-finger vst-smell bg-teal-50 p-4 rounded-lg text-center border-b-4 border-teal-500">
+                SMELL<br><small>Scents</small>
+            </div>
+        </div>
+
+    </div>
+<!-- Pro Tip -->
+<div class="mt-8 bg-yellow-50 border border-yellow-200 p-4 rounded-lg flex items-start">
+    <div class="text-yellow-500 text-2xl mr-4"><i class="fas fa-lightbulb"></i></div>
+    <div>
+        <h4 class="font-bold text-yellow-800">Pro-Tip</h4>
+        <p class="text-sm text-yellow-900">Psychological Safety – Remind students that in the brainstorming phase, every idea is valid. There are no "wrong" creative thoughts.</p>
+    </div>
+</div>
+</section>
+
+
+
+        <!-- Universal Frameworks -->
+        <section id="frameworks" class="page-container p-10 mb-8 rounded-lg">
+            <h2 class="text-3xl font-bold text-slate-800 chapter-header">5. Universal Frameworks (Macro Skills)</h2>
+            <p class="mb-6 text-gray-600">Use these creative "twists" to adapt any standard English lesson.</p>
+
+            <div class="space-y-6">
+                <!-- Skill 1 -->
+                <div class="bg-indigo-50 p-6 rounded-lg border-l-4 border-indigo-500">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold text-indigo-900">Writing: The "Constraint-Twist"</h3>
+                        <span class="text-sm font-semibold bg-indigo-200 text-indigo-800 px-2 py-1 rounded">Keyword Lockdown</span>
+                    </div>
+                    <p class="text-sm mb-3"><strong>Creative Action:</strong> Forbid 5 obvious words related to the topic to force vocabulary expansion.</p>
+                    <div class="bg-white p-3 rounded text-sm text-gray-700">
+                        <p><strong>Grade 7:</strong> Forbid 2-3 words.</p>
+                        <p><strong>Grade 10:</strong> Forbid 5-7 abstract words.</p>
+                    </div>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="bg-orange-50 p-6 rounded-lg border-l-4 border-orange-500">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold text-orange-900">Speaking: The "Perspective-Shift"</h3>
+                        <span class="text-sm font-semibold bg-orange-200 text-orange-800 px-2 py-1 rounded">Unlikely Advocate</span>
+                    </div>
+                    <p class="text-sm mb-3"><strong>Creative Action:</strong> Role-play an unrelated persona arguing for the topic.</p>
+                    <div class="bg-white p-3 rounded text-sm text-gray-700">
+                        <p><strong>Grade 7:</strong> Fun, simple roles (e.g., a confused alien).</p>
+                        <p><strong>Grade 10:</strong> Complex roles (e.g., a historical figure, a villain).</p>
+                    </div>
+                </div>
+
+                <!-- Skill 3 -->
+                <div class="bg-teal-50 p-6 rounded-lg border-l-4 border-teal-500">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold text-teal-900">Reading: "Subtext Reconstruction"</h3>
+                        <span class="text-sm font-semibold bg-teal-200 text-teal-800 px-2 py-1 rounded">The Missing Link</span>
+                    </div>
+                    <p class="text-sm mb-3"><strong>Creative Action:</strong> Remove a paragraph and have students forge the missing link.</p>
+                    <div class="bg-white p-3 rounded text-sm text-gray-700">
+                        <p><strong>Grade 7:</strong> Provide a word bank.</p>
+                        <p><strong>Grade 10:</strong> Change the genre (e.g., write the missing link as a poem).</p>
+                    </div>
+                </div>
+
+                 <!-- Skill 4 -->
+                 <div class="bg-pink-50 p-6 rounded-lg border-l-4 border-pink-500">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="text-xl font-bold text-pink-900">Listening: "Sensory Blueprint"</h3>
+                        <span class="text-sm font-semibold bg-pink-200 text-pink-800 px-2 py-1 rounded">Blind Architect</span>
+                    </div>
+                    <p class="text-sm mb-3"><strong>Creative Action:</strong> Dictate sensory details for a partner to draw without seeing the source.</p>
+                    <div class="bg-white p-3 rounded text-sm text-gray-700">
+                        <p><strong>Grade 7:</strong> Concrete objects.</p>
+                        <p><strong>Grade 10:</strong> Abstract or symbolic concepts.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-slate-800 text-white p-6 rounded-lg">
+                <h3 class="text-lg font-bold mb-3 border-b border-slate-600 pb-2">Implementation & Scaling Guide</h3>
+                <ol class="list-decimal pl-5 space-y-2 text-sm">
+                    <li><strong class="text-blue-300">Set the Core:</strong> Choose lesson competency (e.g., Modals, Past Tense).</li>
+                    <li><strong class="text-blue-300">Apply the Twist:</strong> Select a Universal Action (Keyword Lockdown, Unlikely Advocate…).</li>
+                    <li><strong class="text-blue-300">Scale the Constraint:</strong> Adjust difficulty to match grade level / Zone of Proximal Development (ZPD).</li>
+                </ol>
+            </div>
+			
+			<!-- Pro Tip -->
+<div class="mt-8 bg-yellow-50 border border-yellow-200 p-4 rounded-lg flex items-start">
+    <div class="text-yellow-500 text-2xl mr-4"><i class="fas fa-lightbulb"></i></div>
+    <div>
+        <h4 class="font-bold text-yellow-800">Pro-Tip</h4>
+        <p class="text-sm text-yellow-900">Adjust Difficulty – Scale prompts based on grade level (see the Universal Frameworks section below).</p>
+    </div>
+</div>
+        </section>
+
+        <!-- New Section: Assessment Matrix & Guide -->
+        <section id="rubrics" class="page-container p-10 mb-8 rounded-lg">
+            <h2 class="text-3xl font-bold text-slate-800 chapter-header">6. Assessment: The Creative Thinking Matrix</h2>
+            <p class="mb-6 text-gray-600">Instead of a standard rubric that only grades the final essay or project, use a matrix that evaluates the process.</p>
+
+            <!-- The Matrix Table -->
+            <div class="overflow-x-auto mb-8">
+                <table class="w-full text-left border-collapse border border-slate-200">
+                    <thead class="bg-slate-800 text-white">
+                        <tr>
+                            <th class="p-3 border border-slate-700 w-1/4">Phase</th>
+                            <th class="p-3 border border-slate-700 w-2/5">What to Assess</th>
+                            <th class="p-3 border border-slate-700">Evidence/Output</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm">
+                        <tr class="odd:bg-white even:bg-slate-50 border-b border-slate-200">
+                            <td class="p-3 font-bold text-blue-700">Divergent Thinking</td>
+                            <td class="p-3">Fluency (number of ideas) and Flexibility (different types of ideas).</td>
+                            <td class="p-3">Brainstorming maps or "Idea Trash Cans" (rejected ideas).</td>
+                        </tr>
+                        <tr class="odd:bg-white even:bg-slate-50 border-b border-slate-200">
+                            <td class="p-3 font-bold text-blue-700">Elaboration</td>
+                            <td class="p-3">How the student adds detail and "meat" to a basic concept.</td>
+                            <td class="p-3">Drafts, outlines, or annotated sketches.</td>
+                        </tr>
+                        <tr class="odd:bg-white even:bg-slate-50 border-b border-slate-200">
+                            <td class="p-3 font-bold text-blue-700">Risk-Taking</td>
+                            <td class="p-3">Willingness to try a non-obvious solution or unique "voice."</td>
+                            <td class="p-3">Student reflection: "Why did you choose this path?"</td>
+                        </tr>
+                        <tr class="odd:bg-white even:bg-slate-50 border-b border-slate-200">
+                            <td class="p-3 font-bold text-blue-700">Synthesis</td>
+                            <td class="p-3">Connecting two unrelated concepts in an English task.</td>
+                            <td class="p-3">The final output (poem, speech, or analysis).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Self Reflection Prompt -->
+            <div class="bg-purple-50 border-l-4 border-purple-500 p-6 mb-8 rounded-r-lg">
+                <h3 class="text-lg font-bold text-purple-900 mb-2">Self-Reflection Prompt</h3>
+                <p class="italic text-purple-800 font-serif leading-relaxed">"I chose to [insert creative choice] because I wanted to challenge the usual idea of [concept]. One 'risk' I took in this assignment was..."</p>
+            </div>
+
+            <!-- Teacher's Guide Sheet -->
+            <h3 class="text-2xl font-bold text-slate-800 mb-6 border-b pb-2">🔍 Teacher’s Guide Sheet: Decoding Creativity</h3>
+            <div class="space-y-6">
+                <!-- 1. Fluency -->
+                <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm">
+                    <h4 class="font-bold text-blue-700 text-lg mb-2">1. Fluency & Flexibility (The "Idea" Phase)</h4>
+                    <p class="text-sm text-gray-500 mb-4">How many ideas did they have, and how different were they?</p>
+                    <div class="grid md:grid-cols-2 gap-4 text-sm">
+                        <div class="bg-red-50 p-3 rounded border border-red-100"><strong class="text-red-800">Level 1 (Emerging):</strong> Student picks the most obvious answer (e.g., Success = Money).</div>
+                        <div class="bg-orange-50 p-3 rounded border border-orange-100"><strong class="text-orange-800">Level 2 (Developing):</strong> 2-3 very similar ideas (e.g., Success = Money, Trophy).</div>
+                        <div class="bg-blue-50 p-3 rounded border border-blue-100"><strong class="text-blue-800">Level 3 (Proficient):</strong> Ideas from different categories (e.g., Success = Money, Inner Peace, Failure).</div>
+                        <div class="bg-green-50 p-3 rounded border border-green-100"><strong class="text-green-800">Level 4 (Exemplary):</strong> Unrelated but perfect fits (e.g., Success = The silence after work).</div>
+                    </div>
+                </div>
+
+                <!-- 2. Risk Taking -->
+                 <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm">
+                    <h4 class="font-bold text-blue-700 text-lg mb-2">2. Risk-Taking (The "Courage" Phase)</h4>
+                    <p class="text-sm text-gray-500 mb-4">Did they stay in the comfort zone or push the boundaries?</p>
+                    <div class="grid md:grid-cols-3 gap-4 text-sm">
+                        <div class="bg-slate-50 p-3 rounded border border-slate-200">
+                            <strong class="block mb-1 text-slate-700">Low Risk</strong>
+                            Uses standard "school" language; follows template exactly; avoids complex themes.
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded border border-slate-200">
+                            <strong class="block mb-1 text-slate-700">Moderate Risk</strong>
+                            Uses sophisticated vocabulary; tries slightly different structures; plays with one unique metaphor.
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded border border-slate-200">
+                            <strong class="block mb-1 text-slate-700">High Risk</strong>
+                            Breaks rules intentionally (e.g., non-linear poem); uses provocative/personal voice; experimental formatting.
+                        </div>
+                    </div>
+                 </div>
+
+                <!-- 3. Elaboration -->
+                 <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm">
+                    <h4 class="font-bold text-blue-700 text-lg mb-2">3. Elaboration (The "Depth" Phase)</h4>
+                    <p class="text-sm text-gray-500 mb-4">Is the idea "thin" or "rich"?</p>
+                    <div class="grid md:grid-cols-2 gap-4 text-sm">
+                        <div class="bg-gray-50 p-3 rounded border border-gray-200">
+                            <strong class="text-gray-800 block mb-1">Thin</strong>
+                            The idea is original but under-explained. (e.g., "The sky was a bruised plum." — End of description.)
+                        </div>
+                        <div class="bg-indigo-50 p-3 rounded border border-indigo-100">
+                            <strong class="text-indigo-800 block mb-1">Rich</strong>
+                            Builds a world around the idea. Explains the 'why' and 'how' through descriptive detail and layers of meaning.
+                        </div>
+                    </div>
+                 </div>
+            </div>
+
+            <!-- Pro Tip -->
+            <div class="mt-8 bg-yellow-50 border border-yellow-200 p-4 rounded-lg flex items-start">
+                <div class="text-yellow-500 text-2xl mr-4"><i class="fas fa-lightbulb"></i></div>
+                <div>
+                    <h4 class="font-bold text-yellow-800">Pro-Tip</h4>
+                    <p class="text-sm text-yellow-900">If a student's work makes you stop and say 'I've never seen a student do it this way before,' that is an automatic Level 4 in Flexibility.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guidance & Tips
+        <section id="guidance" class="page-container p-10 mb-8 rounded-lg page-break">
+            <h2 class="text-3xl font-bold text-slate-800 chapter-header">7. Teacher Guidance & Tips</h2>
+            <ul class="space-y-4">
+                <li class="flex items-start">
+                    <div class="flex-shrink-0 h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mt-1 mr-3">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-700">Rotate Roles</h4>
+                        <p class="text-sm text-gray-600">Ensure every student gets a chance to be the Writer, Presenter, or Editor in collaborative activities.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <div class="flex-shrink-0 h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mt-1 mr-3">
+                        <i class="fas fa-sliders-h"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-700">Adjust Difficulty</h4>
+                        <p class="text-sm text-gray-600">Scale prompts based on grade level (see the Universal Frameworks section below).</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <div class="flex-shrink-0 h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mt-1 mr-3">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-700">Psychological Safety</h4>
+                        <p class="text-sm text-gray-600">Remind students that in the brainstorming phase, every idea is valid. There are no "wrong" creative thoughts.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <div class="flex-shrink-0 h-6 w-6 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mt-1 mr-3">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-700">Formative Assessment</h4>
+                        <p class="text-sm text-gray-600">Use these activities as natural checkpoints to see if students grasp the core lesson concepts.</p>
+                    </div>
+                </li>
+            </ul>
+        </section> -->
+
+        <!-- Appendix -->
+        <section id="appendix" class="page-container p-10 mb-8 rounded-lg page-break">
+            <h2 class="text-3xl font-bold text-slate-800 chapter-header">7. Appendix / Supplementary Materials</h2>
+            
+            <!-- Tab 1: Prompt Cards -->
+            <h3 class="text-xl font-bold text-blue-700 mb-4">A. Creative Prompt Cards (Printable)</h3>
+            <p class="mb-4 text-sm text-gray-600">Cut these out for quick "Jar of Ideas" warm-ups.</p>
+            <div class="grid md:grid-cols-3 gap-4 mb-8">
+                <!-- Card 1 -->
+                <div class="border-2 border-dashed border-gray-300 p-6 rounded-lg bg-yellow-50 text-center flex flex-col justify-center h-40">
+                    <i class="fas fa-key text-yellow-500 text-2xl mb-2"></i>
+                    <p class="font-serif italic">"You find a key that doesn't fit any lock in your house, but it fits a small hole in the floor..."</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="border-2 border-dashed border-gray-300 p-6 rounded-lg bg-blue-50 text-center flex flex-col justify-center h-40">
+                    <i class="fas fa-dog text-blue-500 text-2xl mb-2"></i>
+                    <p class="font-serif italic">"Your pet starts speaking fluent English, but only to complain about the food."</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="border-2 border-dashed border-gray-300 p-6 rounded-lg bg-green-50 text-center flex flex-col justify-center h-40">
+                    <i class="fas fa-clock text-green-500 text-2xl mb-2"></i>
+                    <p class="font-serif italic">"You wake up and realize it is yesterday morning again. What do you change?"</p>
+                </div>
+                 <!-- Card 4 -->
+                 <div class="border-2 border-dashed border-gray-300 p-6 rounded-lg bg-purple-50 text-center flex flex-col justify-center h-40">
+                    <i class="fas fa-rocket text-purple-500 text-2xl mb-2"></i>
+                    <p class="font-serif italic">"Gravity stops working for exactly 10 seconds every day at noon."</p>
+                </div>
+                 <!-- Card 5 -->
+                 <div class="border-2 border-dashed border-gray-300 p-6 rounded-lg bg-red-50 text-center flex flex-col justify-center h-40">
+                    <i class="fas fa-door-open text-red-500 text-2xl mb-2"></i>
+                    <p class="font-serif italic">"The door to the classroom leads to a different biome (jungle, desert, ice) every time it opens."</p>
+                </div>
+                 <!-- Card 6 -->
+                 <div class="border-2 border-dashed border-gray-300 p-6 rounded-lg bg-orange-50 text-center flex flex-col justify-center h-40">
+                    <i class="fas fa-mask text-orange-500 text-2xl mb-2"></i>
+                    <p class="font-serif italic">"Write a dialogue between a Superhero and their Villain waiting in line for coffee."</p>
+                </div>
+            </div>
+
+            <!-- Tab 2: Story Template -->
+            <h3 class="text-xl font-bold text-blue-700 mb-4 mt-8">B. "The Creative Twist" Story Template</h3>
+            <div class="border border-slate-300 p-6 rounded-lg bg-white">
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">1. The Setup (Who & Where)</label>
+                        <div class="h-10 border-b border-gray-300 bg-gray-50"></div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">2. The Goal (What do they want?)</label>
+                        <div class="h-10 border-b border-gray-300 bg-gray-50"></div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-purple-700 mb-1">3. The Creative Twist (What unlikely thing happens?)</label>
+                        <div class="h-10 border-b border-purple-200 bg-purple-50"></div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1">4. The Resolution (How does it end?)</label>
+                        <div class="h-10 border-b border-gray-300 bg-gray-50"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 3: Quick Rubric -->
+            <h3 class="text-xl font-bold text-blue-700 mb-4 mt-8">C. Quick-Score Checklist (Formative)</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm text-left border border-slate-200">
+                    <thead class="bg-slate-100 text-slate-700">
+                        <tr>
+                            <th class="p-3 border-r">Student Name</th>
+                            <th class="p-3 border-r text-center">Originality<br><span class="font-normal text-xs">(New Ideas)</span></th>
+                            <th class="p-3 border-r text-center">Elaboration<br><span class="font-normal text-xs">(Details Added)</span></th>
+                            <th class="p-3 text-center">Engagement<br><span class="font-normal text-xs">(Participation)</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b">
+                            <td class="p-3 border-r h-12 bg-white"></td>
+                            <td class="p-3 border-r text-center"><input type="checkbox" class="w-4 h-4"></td>
+                            <td class="p-3 border-r text-center"><input type="checkbox" class="w-4 h-4"></td>
+                            <td class="p-3 text-center"><input type="checkbox" class="w-4 h-4"></td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="p-3 border-r h-12 bg-white"></td>
+                            <td class="p-3 border-r text-center"><input type="checkbox" class="w-4 h-4"></td>
+                            <td class="p-3 border-r text-center"><input type="checkbox" class="w-4 h-4"></td>
+                            <td class="p-3 text-center"><input type="checkbox" class="w-4 h-4"></td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="p-3 border-r h-12 bg-white"></td>
+                            <td class="p-3 border-r text-center"><input type="checkbox" class="w-4 h-4"></td>
+                            <td class="p-3 border-r text-center"><input type="checkbox" class="w-4 h-4"></td>
+                            <td class="p-3 text-center"><input type="checkbox" class="w-4 h-4"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- References Section -->
+        <section id="references" class="page-container p-10 mb-8 rounded-lg page-break">
+            <h2 class="text-3xl font-bold text-slate-800 chapter-header">8. References & Bibliography</h2>
+            
+            <div class="space-y-6">
+                <!-- Primary Source -->
+                <div>
+                    <h3 class="text-lg font-bold text-blue-800 mb-2 border-b border-blue-200 pb-1">Primary Research Basis</h3>
+                    <ul class="list-none space-y-2 text-sm text-slate-700">
+                        <li class="pl-4 border-l-4 border-blue-400">
+                            <strong>[Rie Marie S. Dela Cruz]</strong> (2025). <em>English Teachers' Perception, Practices, and Challenges in Integrating Creative Thinking in English Instruction.</em> [Unpublished Thesis/Dissertation].
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Secondary Sources -->
+                <div>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2 border-b border-slate-200 pb-1">Suggested Academic References</h3>
+                    <p class="text-xs text-gray-500 mb-3 italic">The following sources support the theoretical framework of this toolkit:</p>
+                    <ul class="list-none space-y-3 text-sm text-slate-700 pl-4">
+                        <li>
+                            <strong>Guilford, J. P.</strong> (1950). Creativity. <em>American Psychologist</em>, 5(9), 444–454. (Foundational theory on divergent thinking).
+                        </li>
+                        <li>
+                            <strong>Torrance, E. P.</strong> (1974). <em>The Torrance Tests of Creative Thinking: Norms-technical manual.</em> Scholastic Testing Service. (Assessment frameworks for fluency, flexibility, and elaboration).
+                        </li>
+                        <li>
+                            <strong>Richards, J. C.</strong> (2013). Creativity in Language Teaching. <em>Plenary address at the Summer Institute for English Teacher Educators</em>, Spirit of the Season. (Application of creativity in ELT classrooms).
+                        </li>
+                        <li>
+                            <strong>Vygotsky, L. S.</strong> (1978). <em>Mind in Society: The Development of Higher Psychological Processes.</em> Harvard University Press. (Zone of Proximal Development).
+                        </li>
+                        <li>
+                            <strong>Robinson, K.</strong> (2011). <em>Out of Our Minds: Learning to be Creative.</em> Capstone Publishing. (The necessity of creativity in modern education).
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 text-sm py-8 no-print">
+            <p>&copy; 2026 Project CREATE. Junior High School English Department.</p>
+        </footer>
+
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
